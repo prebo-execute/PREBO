@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "PREBO Material Design 3 Design System Specification",
+  "version": "3.0.0",
+  "seedColor": "#1F5F7A",
+  "description": "Comprehensive M3 token specification and component conversion rules for PREBO.",
+  "tokens": {
+    "colors": {
+      "light": {
+        "primary": "#276580",
+        "on-primary": "#ffffff",
+        "primary-container": "#c1e8ff",
+        "on-primary-container": "#001e2b",
+        "secondary": "#4d616c",
+        "on-secondary": "#ffffff",
+        "secondary-container": "#d1e6f3",
+        "on-secondary-container": "#091e27",
+        "tertiary": "#825422",
+        "on-tertiary": "#ffffff",
+        "tertiary-container": "#ffdcbd",
+        "on-tertiary-container": "#2c1600",
+        "error": "#ba1a1a",
+        "on-error": "#ffffff",
+        "error-container": "#ffdad6",
+        "on-error-container": "#410002",
+        "surface": "#f6fafe",
+        "surface-dim": "#d6dade",
+        "surface-bright": "#f6fafe",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f0f4f8",
+        "surface-container": "#eaeef2",
+        "surface-container-high": "#e5e9ed",
+        "surface-container-highest": "#dfe3e7",
+        "on-surface": "#171c1f",
+        "on-surface-variant": "#40484c",
+        "outline": "#71787d",
+        "outline-variant": "#c0c7cd",
+        "inverse-surface": "#2c3134",
+        "inverse-on-surface": "#edf1f5",
+        "inverse-primary": "#95ceed",
+        "scrim": "#000000"
+      },
+      "dark": {
+        "primary": "#95ceed",
+        "on-primary": "#003548",
+        "primary-container": "#004d67",
+        "on-primary-container": "#c1e8ff",
+        "secondary": "#b5cad7",
+        "on-secondary": "#1f333d",
+        "secondary-container": "#364954",
+        "on-secondary-container": "#d1e6f3",
+        "tertiary": "#f7bb7e",
+        "on-tertiary": "#492900",
+        "tertiary-container": "#663d0b",
+        "on-tertiary-container": "#ffdcbd",
+        "error": "#ffb4ab",
+        "on-error": "#690005",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "surface": "#0f1417",
+        "surface-dim": "#0f1417",
+        "surface-bright": "#353a3d",
+        "surface-container-lowest": "#0a0f12",
+        "surface-container-low": "#171c1f",
+        "surface-container": "#1b2023",
+        "surface-container-high": "#262b2e",
+        "surface-container-highest": "#313539",
+        "on-surface": "#dfe3e7",
+        "on-surface-variant": "#c0c7cd",
+        "outline": "#8a9297",
+        "outline-variant": "#40484c",
+        "inverse-surface": "#dfe3e7",
+        "inverse-on-surface": "#2c3134",
+        "inverse-primary": "#276580",
+        "scrim": "#000000"
+      }
+    },
+    "typography": {
+      "family": "Roboto Flex, Roboto, system-ui, sans-serif",
+      "scale": {
+        "displayLarge": {
+          "size": "57px",
+          "lineHeight": "64px",
+          "weight": 400,
+          "tracking": "-0.25px"
+        },
+        "displayMedium": {
+          "size": "45px",
+          "lineHeight": "52px",
+          "weight": 400,
+          "tracking": "0px"
+        },
+        "displaySmall": {
+          "size": "36px",
+          "lineHeight": "44px",
+          "weight": 400,
+          "tracking": "0px"
+        },
+        "headlineLarge": {
+          "size": "32px",
+          "lineHeight": "40px",
+          "weight": 400,
+          "tracking": "0px"
+        },
+        "headlineMedium": {
+          "size": "28px",
+          "lineHeight": "36px",
+          "weight": 400,
+          "tracking": "0px"
+        },
+        "headlineSmall": {
+          "size": "24px",
+          "lineHeight": "32px",
+          "weight": 400,
+          "tracking": "0px"
+        },
+        "titleLarge": {
+          "size": "22px",
+          "lineHeight": "28px",
+          "weight": 500,
+          "tracking": "0px"
+        },
+        "titleMedium": {
+          "size": "16px",
+          "lineHeight": "24px",
+          "weight": 500,
+          "tracking": "0.15px"
+        },
+        "titleSmall": {
+          "size": "14px",
+          "lineHeight": "20px",
+          "weight": 500,
+          "tracking": "0.1px"
+        },
+        "bodyLarge": {
+          "size": "16px",
+          "lineHeight": "24px",
+          "weight": 400,
+          "tracking": "0.5px"
+        },
+        "bodyMedium": {
+          "size": "14px",
+          "lineHeight": "20px",
+          "weight": 400,
+          "tracking": "0.25px"
+        },
+        "bodySmall": {
+          "size": "12px",
+          "lineHeight": "16px",
+          "weight": 400,
+          "tracking": "0.4px"
+        },
+        "labelLarge": {
+          "size": "14px",
+          "lineHeight": "20px",
+          "weight": 500,
+          "tracking": "0.1px"
+        },
+        "labelMedium": {
+          "size": "12px",
+          "lineHeight": "16px",
+          "weight": 500,
+          "tracking": "0.5px"
+        },
+        "labelSmall": {
+          "size": "11px",
+          "lineHeight": "16px",
+          "weight": 500,
+          "tracking": "0.5px"
+        }
+      }
+    },
+    "shape": {
+      "extraSmall": "4px",
+      "small": "8px",
+      "medium": "12px",
+      "large": "16px",
+      "extraLarge": "28px",
+      "full": "9999px"
+    },
+    "elevation": {
+      "tonalSurfaces": [
+        "surface-container-lowest",
+        "surface-container-low",
+        "surface-container",
+        "surface-container-high",
+        "surface-container-highest"
+      ],
+      "shadowLevels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "stateLayers": {
+      "hover": "8%",
+      "focus": "12%",
+      "pressed": "12%",
+      "dragged": "16%",
+      "disabledContent": "38%",
+      "disabledContainer": "12%"
+    },
+    "motion": {
+      "easings": {
+        "emphasized": "cubic-bezier(0.2, 0, 0, 1)",
+        "emphasizedDecelerate": "cubic-bezier(0.05, 0.7, 0.1, 1)",
+        "emphasizedAccelerate": "cubic-bezier(0.3, 0, 0.8, 0.15)",
+        "standard": "cubic-bezier(0.2, 0, 0, 1)"
+      },
+      "durations": {
+        "short": "100-200ms",
+        "medium": "250-350ms",
+        "long": "400-500ms"
+      }
+    },
+    "breakpoints": {
+      "compact": "< 600px",
+      "medium": "600px - 839px",
+      "expanded": "840px - 1199px",
+      "large": "1200px - 1599px",
+      "extraLarge": "1600px+"
+    }
+  },
+  "semanticMapping": {
+    "importance9to10": "Filled primary label (on-primary)",
+    "importance7to8": "primary-container label (on-primary-container)",
+    "importance4to6": "surface-container-high label (on-surface)",
+    "importance1to3": "outlined label (outline-variant, on-surface-variant)",
+    "opportunity": "tertiary-container (on-tertiary-container)",
+    "sentSuccess": "secondary-container with check icon",
+    "pendingRetry": "surface-container-highest with schedule icon",
+    "failedSkipped": "error-container with error icon",
+    "externalLink": "primary text, underline on hover and focus"
+  },
+  "rules": {
+    "noPurpleGradients": true,
+    "noEmoji": true,
+    "singleIconFamily": "Material Symbols Outlined",
+    "noShadowsOnCards": "Tonal elevation first",
+    "opaqueOverlays": true,
+    "minTouchTarget": "48x48dp"
+  }
+}

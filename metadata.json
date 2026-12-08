@@ -1,0 +1,6 @@
+{
+  "name": "PREBO",
+  "description": "PREBO - Global news, market intelligence, AI developments, and startup opportunity radar with AI briefing and multi-channel alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
